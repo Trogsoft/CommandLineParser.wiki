@@ -9,7 +9,7 @@ command verb [operation] [-p parameter] [-p parameter] [...]
 To specify a verb with one (default) operation and a single positional parameter, you can define it like this:
 
 ```c#
-[Verb("")]
+[Verb("greet")]
 public class GreetingVerb : Verb 
 {
    [Operation(isDefault: true)]
