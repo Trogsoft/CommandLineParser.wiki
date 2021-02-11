@@ -1,0 +1,1 @@
+Parameters are passed from the command line into an operation method.
