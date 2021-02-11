@@ -6,6 +6,25 @@ The system operates using a combination of concepts known as Verbs, Operations a
 command verb [operation] [-p parameter] [-p parameter] [...]
 ```
 
+A simple command line program looks like this:
+
+```c#
+using System;
+using Trogsoft.CommandLine;
+
+namespace Command
+{
+    class Program
+    {
+        static int Main(string[] args)
+        {
+            var parser = new Parser();
+            return parser.Run(args);
+        }
+    }
+}
+```
+
 To specify a verb with one (default) operation and a single positional parameter, you can define it like this:
 
 ```c#
