@@ -66,6 +66,32 @@ At the moment, you must use simple built-in parameter types such as
 
 Boolean parameter types do not need a corresponding value.  They are assumed false if not specified, and true if specified.
 
+### Enums
+
+You can use Enum types by specifying the string representation of a value at the command line.
+
+```c#
+[Operation]
+public int MyMethod(MyEnum e) 
+{
+}
+
+public enum MyEnum 
+{
+  EnumValueA,
+  EnumValueB,
+  EnumValueX
+}
+```
+
+```
+command myverb mymethod -e enumvaluex
+```
+
+If the value specified is not valid in the enumeration, the method will not be executed.
+
+### Lists
+
 You can also use Lists of numbers or strings.
 
 ```c#
