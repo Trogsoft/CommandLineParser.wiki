@@ -1,0 +1,1 @@
+Verbs are groups of operations.
