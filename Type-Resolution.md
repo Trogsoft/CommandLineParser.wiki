@@ -19,6 +19,12 @@ public int DateTimeaction(DateTime time)
 }
 ```
 
+You can use this as follows:
+
+```
+command myverb datetime --time "2021-02-15 11:41:22"
+```
+
 ## Writing a Type Resolver
 
 Type Resolver can be written by inheriting from the `TypeResolver<T>` abstract class.
