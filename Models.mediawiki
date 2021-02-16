@@ -1,4 +1,4 @@
-*Minimum version: 0.1.161*
+**Minimum version**: 0.1.161
 
 It is possible to use a class to contain your parameters instead of individual parameters.  These are known as models.  As of version **0.1.161** models can only consist of primitives, strings, enums or lists of these.
 
