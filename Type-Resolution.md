@@ -1,10 +1,8 @@
 If you want to use a type which is more complex than a primitive, enum, string or a list of one of these, then you need to use a type resolver.
 
-Resolvers for the following types are built in:
+See [Built-in Type Resolvers](Built-in_Type_Resolvers).
 
-* [DateTime](DateTimeResolver) (v0.1.162)
-
-For other types, you will need to write a custom type resolver.
+For types not on that list, you will need to write a custom type resolver.
 
 ## Using a Type Resolver
 
