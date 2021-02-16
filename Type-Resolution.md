@@ -35,3 +35,10 @@ public class DateTimeResolver : TypeResolver<DateTime>
     }
 }
 ```
+
+The `TypeResolver<T>` base class has the following helper methods for creating the result for the `Resolve()` method.
+
+* `InvalidValue()` - use to indicate the value was not a valid format.
+* `UnsupportedValue()` - use to indicate the value was not supported.
+* `Failed()` - use to indicate some other kind of failure.
+* `Success(T)` - use to indicate success, and to return the result to the parser engine.
