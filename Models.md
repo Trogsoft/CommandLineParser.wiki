@@ -6,7 +6,7 @@ Parameters inside models work in the same way as parameters on methods but the `
 
 Each parameter should be a property with a public getter and setter.  Properties without public setters will be ignored.
 
-```
+```c#
 public class TestModel
 {
     [Parameter('s',"start", IsRequired = true)]
@@ -34,7 +34,7 @@ command myverb model --start 3 --end 5
 
 Default values in models can be specified either inline or in a constructor.  This will affect whether implicit model parameters are required or not.  For example
 
-```
+```c#
 public class TestModel2
 {
     public string StringWithDefault { get; set; } = "defaultValue"; // Not required
