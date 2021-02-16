@@ -1,0 +1,43 @@
+**Minimum version: 0.1.161**
+
+It is possible to use a class to contain your parameters instead of individual parameters.  These are known as models.  As of version **0.1.161** models can only consist of primitives, strings, enums or lists of these.
+
+Parameters inside models wor in the same way as parameters on methods but the `[Parameter]` attribute should be above each individual parameter in the model, as shown below.
+
+Each parameter should be a property with a public getter and setter.  Properties without public setters will be ignored.
+
+```
+public class TestModel
+{
+    [Parameter('s',"start", IsRequired = true)]
+    public int StartNumber { get; set; }
+
+    [Parameter('e', "end", IsRequired = true)]
+    public int EndNumber { get; set; }
+}
+
+[Operation("model")]
+public int ModelAction(TestModel model)
+{
+    return model.EndNumber - model.StartNumber;
+}
+```
+
+This can then be called using
+
+```
+command myverb model -s 3 -e 5
+command myverb model --start 3 --end 5
+```
+
+## Default Values
+
+Default values in models can be specified either inline or in a constructor.  This will affect whether implicit model parameters are required or not.  For example
+
+```
+public class TestModel2
+{
+    public string StringWithDefault { get; set; } = "defaultValue"; // Not required
+    public string StringWithoutDefault { get; set; } // Required
+}
+```
