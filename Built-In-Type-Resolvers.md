@@ -1,4 +1,9 @@
-The following are the built in type resolvers and a little about how they work.
+The following are the built in type resolvers.  Notes about some of them are at the bottom.
+
+* DateTime
+* Decimal
+* Uri
+* Guid
 
 ## DateTime
 
