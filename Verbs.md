@@ -1,6 +1,6 @@
 Verbs are groups of operations.  You must give a verb a name which can be used to reference it on the command line.
 
-```
+```c#
 [Verb("myverb")]
 public class MyVerb : Verb  // you must also inherit from the Verb class
 {
@@ -13,7 +13,7 @@ This can be accessed at the command line using `myverb`.  This should be a singl
 
 You can specify help text as part of the verb declaration like this:
 
-```
+```c#
 [Verb("myverb", HelpText = "Provides access to some operations")]
 public class MyVerb : Verb 
 {
