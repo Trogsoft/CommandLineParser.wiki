@@ -1,6 +1,6 @@
 If you want to use a type which is more complex than a primitive, enum, string or a list of one of these, then you need to use a type resolver.
 
-See [Built-in Type Resolvers](Built in Type Resolvers).
+See [Built-in Type Resolvers](Built_in_Type_Resolvers).
 
 For types not on that list, you will need to write a custom type resolver.
 
