@@ -41,3 +41,9 @@ public class TestModel2
     public string StringWithoutDefault { get; set; } // Required
 }
 ```
+
+Call using
+
+```
+command myverb model --stringWithoutDefault "test string"
+```
