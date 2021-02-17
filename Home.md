@@ -3,7 +3,7 @@ This is a command line argument parsing library that relies on classes and metho
 The system operates using a combination of concepts known as Verbs, Operations and Parameters as well as convention.
 
 ```
-command verb [operation] [-p parameter] [-p parameter] [...]
+command [verb] [operation] [-p parameter] [-p parameter] [...]
 ```
 
 A simple command line program looks like this:
