@@ -1,5 +1,3 @@
-**Minimum version: 0.1.161**
-
 It is possible to use a class to contain your parameters instead of individual parameters.  These are known as models.  
 
 Parameters inside models work in the same way as parameters on methods but the `[Parameter]` attribute, if specified, should be above each individual parameter in the model, as shown below.
