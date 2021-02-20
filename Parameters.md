@@ -96,7 +96,7 @@ If the value specified is not valid in the enumeration, the method will not be e
 
 ### Lists
 
-You can also use Lists of numbers or strings.
+You can also use Lists of primitives, strings, enums or resolvable types.
 
 ```c#
 [Operation]
