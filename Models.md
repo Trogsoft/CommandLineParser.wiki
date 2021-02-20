@@ -28,6 +28,10 @@ command myverb model -s 3 -e 5
 command myverb model --start 3 --end 5
 ```
 
+## Types
+
+Model property types can be primitives (`int`, `bool`, etc), `string`s, or [resolvable types](), or Lists of any of these.
+
 ## Default Values
 
 Default values in models can be specified either inline or in a constructor.  This will affect whether implicit model parameters are required or not.  For example
