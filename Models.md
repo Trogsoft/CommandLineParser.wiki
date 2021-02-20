@@ -30,7 +30,7 @@ command myverb model --start 3 --end 5
 
 ## Types
 
-Model property types can be primitives (`int`, `bool`, etc), `string`s, or [resolvable types](), or Lists of any of these.
+Model property types can be primitives (`int`, `bool`, etc), `string`s, or [resolvable types](Type-Resolution), or Lists of any of these.
 
 ## Default Values
 
