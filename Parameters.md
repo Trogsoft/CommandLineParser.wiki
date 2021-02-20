@@ -54,15 +54,19 @@ public int MyMethod(string name, int age)
 }
 ```
 
-The above lets you use either `-n` or `--name` to access the `name` parameter, which isn't possible using the implicit system.  You can also specify if parameters are required and also specify help text.
+The above lets you use either `-n` or `--name` to access the `name` parameter, which isn't possible using the implicit system.  You can also specify if parameters are required and also specify help text.  Either the shortname or longname must match the actual parameter name.
 
 ## Parameter Types
 
-At the moment, you must use simple built-in parameter types such as
+Parameters can be any of the following types:
 
 * int/long/decimal/float/double
 * bool
 * string
+* enums
+* [resolvable types](Type-Resolution)
+* lists of the above (see below)
+* [models](Models)
 
 Boolean parameter types do not need a corresponding value.  They are assumed false if not specified, and true if specified.
 
